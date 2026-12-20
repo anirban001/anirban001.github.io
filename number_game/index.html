@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Number Practice</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: grid;
+    place-items: center;
+    padding: 20px;
+    background: #e9f7ff;
+    color: #163b58;
+    font-family: system-ui, -apple-system, sans-serif;
+    text-align: center;
+  }
+  main {
+    width: min(100%, 580px);
+    padding: clamp(24px, 6vw, 48px);
+    background: white;
+    border-radius: 32px;
+    box-shadow: 0 12px 0 #c8e7f7;
+  }
+  h1 { margin: 0 0 24px; font-size: clamp(24px, 5vw, 34px); }
+  #number {
+    display: grid;
+    place-items: center;
+    min-height: clamp(165px, 42vw, 285px);
+    padding: 12px;
+    border: 3px solid #f7db8e;
+    border-radius: 24px;
+    background: #fff5d8;
+    color: #163b58;
+    font-size: clamp(84px, 25vw, 190px);
+    line-height: 1;
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+  }
+  button {
+    width: 100%;
+    margin-top: 28px;
+    padding: 16px 24px;
+    border: 0;
+    border-radius: 18px;
+    background: #08785e;
+    color: white;
+    font: inherit;
+    font-size: 28px;
+    font-weight: 750;
+    cursor: pointer;
+    box-shadow: 0 5px 0 #055c48;
+  }
+  button:hover { background: #06634e; }
+  button:active { transform: translateY(3px); box-shadow: 0 2px 0 #055c48; }
+  button:focus-visible { outline: 4px solid #2348a1; outline-offset: 5px; }
+  p { margin: 22px 0 0; color: #49647a; font-size: 15px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>What number is this?</h1>
+  <div id="number" role="status" aria-live="polite" aria-atomic="true"></div>
+  <button type="button" id="next">Next &rarr;</button>
+  <p>Number practice: 1–100</p>
+</main>
+<script>
+  const display = document.getElementById("number");
+  const nextButton = document.getElementById("next");
+  let currentNumber = 0;
+
+  function nextNumber() {
+    let number;
+    // Generate a random integer from 1 through 100.
+    // Avoid showing the same number twice in a row.
+    do {
+      number = Math.floor(Math.random() * 100) + 1;
+    } while (number === currentNumber);
+
+    currentNumber = number;
+    display.textContent = number;
+  }
+
+  nextButton.addEventListener("click", nextNumber);
+  nextNumber();
+</script>
+</body>
+</html>
