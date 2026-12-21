@@ -1,0 +1,582 @@
+################################################################################
+Zero to One: Peter Thiel, Blake Masters
+################################################################################
+My summary:
+################################################################################
+
+Humanity faces four possible futures: recurrent collapse, a lasting plateau,
+extinction, or a singularity characterized by exponential progress. The author
+considers the first two unlikely, while extinction leaves no future to
+contemplate. The only constructive course, therefore, is to actively pursue a
+transformative future through deliberate planning, technological innovation, and
+bold risk-taking.
+
+What important truth do very few people agree with you on? What valuable company
+is nobody building? One way to approach these questions is to examine what
+everyone already agrees on, particularly in the context of a bubble. The goal is
+not to blindly oppose the crowd but to think independently. In business, it is
+not enough to create value; you must also be able to capture some of that value.
+
+Going from zero to one represents vertical progress through innovation, while
+going from one to many represents horizontal progress through replication and
+globalization. The wrong lessons learned from the dot-com bubble were to make
+incremental advances, remain flexible, and focus on improving upon the
+competition. Building an undifferentiated commodity business is unlikely to
+generate lasting value. Perfect competition erodes profits, whereas monopolies
+have the resources and freedom to think beyond their daily survival. Successful
+companies are unique because they solve distinct problems; unsuccessful
+companies are alike because they fail to escape competition. Competition and
+capitalism, rather than being complementary, are fundamentally opposed. Business
+conversations incorrectly draw metaphors from war which is more appropriate for
+"competitive" environments.
+
+Think from first principles and seek opportunities in unexpected places.
+Creating breakthrough technologies requires ambition, boldness, and a
+willingness to disregard conventional wisdom. People who are less sensitive to
+social cues may find it easier to pursue independent ideas rather than compete
+for obvious rewards. High-achieving students often remain trapped in competition
+until they reach its limits, while supposedly poor students may simply struggle
+with a standardized approach to learning.
+
+Static monopolies are undesirable because they merely collect rents, whereas
+creative monopolies benefit society by introducing entirely new products and
+categories. A monopoly is a great business only if it can endure. Determining
+whether a company will survive another decade requires qualitative judgment, not
+just financial analysis. Service businesses, such as yoga studios, are
+particularly difficult to turn into lasting monopolies.
+
+In business, money is either an important thing or it is everything. Intense
+competition forces companies to focus on immediate profitability and survival,
+leaving little room for long-term planning, employee welfare, or ethical
+considerations. Monopolies, by contrast, have the financial freedom to pursue
+goals beyond profit and invest in the future.
+
+Both monopolists and competitive businesses misrepresent their markets to serve
+their own interests. Competitive businesses exaggerate their uniqueness by
+defining their markets as the intersection of several smaller markets, while
+monopolists conceal their dominance by defining their markets as the union of
+several larger ones. Despite their claims of differentiation, competitive
+businesses must constantly fight for survival.
+
+Start with a small but substantial market and dominate it. Finding a few hundred
+or thousand customers who genuinely need your product is more promising than
+pursuing 1% of a $100 billion market. Amazon, for example, began with books
+before expanding into CDs, software, and other products. Rather than seeking to
+disrupt an existing industry and attract unnecessary opposition, focus on
+creating something new. Entrepreneurs can capitalize on large-scale insights
+only when their execution begins at a micro scale.
+
+A great monopoly offers something so superior that no competitor can provide a
+close substitute. Its advantages typically include proprietary technology that
+is 10x better than existing alternatives, network effects, economies of scale,
+and strong branding. Businesses built around network effects rarely appeal to
+conventional MBA thinking because their initial markets often appear too small
+to be attractive.
+
+The existence of successful serial entrepreneurs challenges the notion that
+success is primarily a matter of luck. Rather than pursuing a wide range of
+activities without a clear purpose, individuals should strive to become uniquely
+capable at something valuable. "Definite optimism" encourages engineering and
+long-term planning, while "indefinite optimism" favors finance, law, and
+procedural thinking. Excessive reliance on probability, experimentation, and
+incremental improvement can undermine the pursuit of ambitious goals, as the
+author argues in the case of biotechnology startups. Lean practices are a
+methodology, not an objective, and incremental improvements may lead to local
+rather than global maxima. Evolution without direction is not necessarily
+progress; great entrepreneurs are fundamentally designers. A startup offers an
+opportunity to exercise deliberate control over the future rather than surrender
+to chance.
+
+The power law governs not only venture capital but also individual career
+choices. A handful of companies generate exponentially more value than the rest,
+making indiscriminate diversification and the "spray and pray" approach
+ineffective in the author's view. A venture investor should look for companies
+with the potential to return the value of the entire fund. Yet conventional
+education encourages uniformity, giving equal attention to different subjects
+and expecting students to progress at similar rates. Rather than diversifying
+across numerous activities, individuals should develop skills they excel at and
+that will remain valuable in the future. Not everyone should found a company;
+joining the right one can be more rewarding, since differences between companies
+often dwarf differences between roles within them.
+
+Every great business begins with a secret: a valuable opportunity that others
+have overlooked. Modern society increasingly dismisses the existence of secrets
+because of incrementalism, risk aversion, complacency, and the assumption that
+anything possible must already have been done. Yet discoveries such as Wiles's
+proof of Fermat's Last Theorem and the emergence of companies like Uber, Lyft,
+Airbnb, and Facebook demonstrate otherwise. Opportunities remain in science,
+medicine, engineering, and technology, including unresolved problems such as
+cancer, dementia, and metabolic decline. Secrets can be found by examining
+nature, human behavior, hidden injustices, uncomfortable truths, and fields that
+have not yet been fully institutionalized, such as nutrition. Once discovered, a
+valuable secret should generally be shared only with those working to realize
+it.
+
+A startup should consist of fully committed people who are invested in its
+success, with limited exceptions for specialized professionals such as lawyers
+and accountants. The author favors full-time, in-person collaboration over
+consultants, part-time employees, and remote arrangements. Recruiting is a core
+competency that should not be outsourced. Attracting the earliest employees
+through equity is easier than convincing later hires to join, particularly when
+they could earn more at an established company like Google. Compelling reasons
+to join a startup must be specific to its mission and team. Employees may differ
+outwardly but should share a genuine obsession with what the company is
+building.
+
+Customers will not automatically come simply because a great product exists.
+Sales and distribution are difficult, frequently underestimated, and capable of
+creating a monopoly even without significant product differentiation.
+Engineering deals largely with deterministic systems, while sales involves
+probabilistic human behavior. Effective advertising shapes future purchasing
+decisions subtly, and the best salesmanship often goes unnoticed. Complex sales
+should involve the CEO directly, while certain markets fall into a difficult
+middle ground between personal sales and traditional advertising. Distribution
+follows a power law: one effective channel is often worth far more than several
+mediocre ones. Poor distribution can destroy an otherwise excellent business.
+Everyone, from employees to founders and investors, is ultimately selling
+something.
+
+Every startup must answer seven fundamental questions: Can it create
+breakthrough technology rather than incremental improvements? Is the timing
+right? Can it dominate a small initial market? Does it have the right team? Can
+it effectively distribute its product? Will its market position remain
+defensible ten or twenty years into the future? Has it discovered a unique
+opportunity that others have overlooked? No industry is so important that merely
+participating in it guarantees the creation of a great company.
+
+Innovative companies often resemble feudal monarchies more than conventional
+modern organizations. Distinctive founders can be both more powerful and more
+dangerous than interchangeable managers. Unlike the general population, whose
+characteristics tend toward a normal distribution, exceptional founders often
+exhibit extreme and seemingly contradictory traits, alternating between charisma
+and abrasiveness or occupying the roles of both insider and outsider. The rise
+and tragic downfall of celebrated cultural figures illustrate the dangers of
+extreme individualism and personal mythology. Founders must avoid overestimating
+their own importance and remember that their ultimate responsibility is to bring
+out the best in everyone at the company.
+
+################################################################################
+============================
+ZERO TO ONE IN THE AGE OF AI
+============================
+
+AI reinforces the central thesis of Zero to One: discover overlooked
+opportunities, create something new, and capture the value you create.
+What changes is the nature of scarcity and competitive advantage.
+
+1. BUILD DURABLE ADVANTAGES
+
+As software becomes cheaper to build and easier to imitate, proprietary
+technology alone may offer less protection. Seek advantages that compound
+through usage: unique data, customer relationships, workflow integration,
+distribution, institutional knowledge, and trust.
+
+2. BENEFIT FROM AI PROGRESS
+
+Ask whether your company becomes more valuable if AI becomes ten times better
+and cheaper. Avoid building a business whose relevance depends on current model
+limitations. Own assets and capabilities that become more productive as AI
+improves. Be mindful of dependence on model providers that could become
+competitors.
+
+3. MEASURE OUTCOMES, NOT TECHNOLOGY
+
+Apply Thiel's tenfold improvement principle to customer outcomes rather than
+technical capabilities. AI offers opportunities to sell completed work instead
+of software that assists workers. Measure the full cost, quality, and
+reliability of the outcome, including verification and oversight.
+
+4. DISCOVER SECRETS OUTSIDE THE MODEL
+
+Widely accessible knowledge offers diminishing differentiation. Seek firsthand
+insights, tacit expertise, unpublished discoveries, and discrepancies between
+conventional wisdom and reality. Use AI to investigate independent hypotheses
+rather than outsource the formation of those hypotheses.
+
+5. START WITH A NICHE
+
+AI makes previously uneconomical niches easier to serve. Specialized businesses
+can build deep operational knowledge and relationships that general-purpose
+products lack. A niche should be small enough to dominate but, for ambitious
+founders, provide a foundation for expansion.
+
+6. BE DEFINITE ABOUT GOALS, FLEXIBLE ABOUT METHODS
+
+Maintain conviction about the problem and long-term vision while remaining
+flexible about implementation. Models, architectures, and costs can change
+rapidly. Experimentation guided by a clear objective is not the indefinite
+optimism Thiel criticizes. Ask what has only recently become possible and what
+complementary capabilities are still missing.
+
+7. PRIORITIZE DISTRIBUTION
+
+As good products become more abundant, customer access, trust, and retention
+become relatively more valuable. AI agents may also become important
+intermediaries, creating new distribution channels and gatekeepers. Building a
+product is insufficient without a credible path to customers.
+
+8. BUILD SMALLER, HIGH-LEVERAGE TEAMS
+
+Recruit people with independent judgment, complementary domain expertise,
+intellectual curiosity, and ownership of outcomes. AI amplifies capable teams,
+but productivity gains vary. Evaluate actual results, not the volume of
+AI-generated work.
+
+9. REDESIGN HUMAN-MACHINE COLLABORATION
+
+AI can both complement and substitute for human labor. Rather than simply
+automating existing tasks, redesign workflows around the respective strengths of
+humans and machines. Preserve human accountability and judgment where objectives
+are unclear, errors are costly, or reliable verification is difficult.
+
+10. FOLLOW THE VALUE, NOT JUST THE TECHNOLOGY
+
+AI lowers barriers to entrepreneurship while potentially concentrating economic
+power among infrastructure and platform providers. Understand who controls
+scarce resources, customer access, and pricing. Creating substantial value does
+not guarantee capturing it. Power-law economics may persist or intensify at
+different layers of the industry.
+
+11. DISTINGUISH ADOPTION FROM INNOVATION
+
+Making existing tasks cheaper is useful but often represents horizontal
+progress. Redesigning entire industries is more ambitious; creating previously
+impossible capabilities is genuine zero-to-one progress. Some of the deepest
+opportunities may lie where AI meets difficult physical, scientific, or
+institutional problems.
+
+CONCLUSION
+
+When code, information, analysis, and prototypes become abundant, problem
+selection, independent judgment, firsthand knowledge, trust, and verification
+become relatively more valuable.
+
+The fundamental question for an AI-era founder: if everyone had access to
+extraordinarily capable AI, what could you still do that almost nobody else
+could?
+
+
+################################################################################
+Details
+################################################################################
+
+# preface: zero to one
+= fine tuning existing lines of business is a dead end
+= don't copy, every founder is unique
+= think from first principles and find opportunity in unique places
+= miracles, new technology
+
+
+# ch 1: challenge of the future
+= ask new candidates: "what important truth do very few people agree with you on?"
+= 0-to-1 is vertical progress
+= 1-n is horizontal progress (copying, globalization)
+= most technological growth in last few decades have been in digital tech
+= most other tech areas are really old
+= question received ideas & rethink business from scratch
+
+
+# ch 2: party like its 1999
+= "what important truth do very few people agree with you on?"
+= opposite question: what does everyone agree on? (i.e. a bubble)
+= dot com bubble taught the following wrong lessons:
+   == make incremental advances,
+   == stay lean and flexible
+   == improve on the competition
+   == focus on the product, not sales
+= opposite is probably true:
+  == better to have bigger bets
+  == bad plan is better than no plan
+  == competitive markets destroy profits
+  == sales matter just as much as product
+= we may need some 1999 style hubris and exuberance to build something big again
+= dont just blindly oppose the crowd, think for yourself
+
+
+# ch 3: all happy companies are different
+= what valuable company is no one building?
+= its not enough to just create value, you also need to capture it for yourself
+= "perfect competition" is bad, equilibrium state, no one makes money
+= opposite is monopoly (not the illegal ones)
+= it is so good at what it does, no other firm can offer a close substitute
+= if you want to create and capture lasting value, don't build an undifferentiated commodity business
+= both monopolists and competitors lie about market conditions to serve their own needs
+= non-monopolists exaggerate their distinction by defining their market as the intersection of smaller markets
+= monopolists disguise their monopoly by framing their market as the union of several large markets
+= non-monopolists: would have to fight hard to survive - competitors everywhere
+= money is either "very important" or "everything"
+= only monopolies have enough space to think beyond daily struggle
+= static monopolies are bad - they are just rent collectors
+= creative monopolies are good - give customers more choices by adding more new categories in the world
+= all happy companies are different - they all earned a monopoly by solving a unique problem
+= all failed companies are same - they failed to escape competition
+
+# ch 4: the ideology of competition
+= good students keep competing in classrooms till they can, then one day they reach the limit
+= so called bad students are probably just bad at learning in one uniform way
+= author failed to get a supreme court clerkship at the end of law school, that was probably blessing in disguise
+= "all Rhodes scholars had a great future in their past"
+= business conversations draw metaphors from war incorrectly, "competitive" environments need war, not monopolies
+= people with Asperger's like social ineptitude are less likely to catch social cues and stick to their resolutions
+= and more likely to stay away from competitive crowds running after obvious prizes
+
+
+# ch 5: last mover advantage
+= monopoly is a great business only if it can endure the future
+= current worth  == predicted ability to generate cash flows in the future
+= current value of a business == net present value of future cash flows
+= will this business still be around 10 years from now? numbers alone wont give you the answer
+= will need to think critically about qualitative characteristics of the business
+= some key dimensions:
+  == proprietary technology (10x better than closest substitute)
+  == network effects
+  == economies of scale
+  == branding
+= successful "network effects" companies rarely get started by MBA types
+  == initial markets are so small that they don't appear to be business opportunities at first
+= economy of scale: fixed costs can be spread out over greater quantities of sales
+= service businesses are difficult to make monopolies (e.g. yoga studio)
+= polishing the surface (e.g. copying Apple superficially) is not a proxy for underlying substance
+= start small and monopolize
+= small is not zero. find 100 or 1000 people who really need your product and service them
+= its a red flag when entrepreneurs talk about getting "1% of a $100 billion market"
+= scaling up after establishing a niche - e.g. amazon, started with books, then expanded to CD's, software, other items
+= dont try to "disrupt" (by definition you are taking on a domain that already exists), create something new instead
+= disruption attracts attention - the bad kind
+= "first mover advantage" is not really an advantage, it may be a tactic at best
+= try to be the last mover
+
+
+# ch 6: you are not a lottery ticket
+
+= if success was mostly a matter of luck, then serial entrepreneurs (e.g. elon) wouldn't exist
+= why are you reading this book if you believe in luck?
+= shallow men believe in luck, strong men believe in cause and effect
+= many kids prepare for a lot of extracurricular activities, for nothing in particular
+= much better strategy to be a monopoly of one
+= indefinite pessimism: e.g. Europe, kick the can down the road and wait for the inevitable
+= this explains Europe's famous vacation mania
+= definite pessimism: e.g. China. some examples about why China is growing (started at a low base)
+= and they are very worried if they can sustain the growth
+= definite optimism: USA between 1945 and 1970
+= people born in this period saw things getting better every year for no reason in particular
+= indefinite optimism: USA after 1982
+= definite optimism calls for more engineers, indefinite optimism calls for more bankers & lawyers
+= you wont play in wall street unless you are an optimist, but you don't know which sector
+= earlier govt used to provide specific solutions to engg problems (e.g. atomic weapons, lunar exploration)
+= now govt is just a mega insurance policy, social sec, medicare and a dizzying array of payment transfer programs
+= in philosophy, policy and business, arguing over process has become a way to endlessly defer making concrete plans for a better future
+= too much reliance on probabilistic distributions? accepting reality as it is and not trying to change?
+= biologists unsuccessfully try to hit gold (like Fleming's penicillin discovery) by random trials
+= Eroom's law (inverse of Moore's law), new drugs per every billion dollars has halved every 9 years since 1950's
+= weakness of biotech startups, author blames the lack of commitment and overreliance on getting lucky
+= is indefinite optimism even possible? the other 3 combinations are self-fulfilling
+= progress without planning is what we call evolution, its not really progress
+= "lean" ness is a methodology, not a goal. incremental changes take you to local maxima, not global maxima
+= a company is the strangest place for indefinite optimism
+= why do you think your business would succeed with a specific plan?
+= Darwinism is a fine theory in many contexts, but in startups, intelligent design works best
+= every great enterpreneur is first and foremost a designer
+= Apple did not just create beautiful products, they first created great multi-year plans for building beautiful products
+= long term planning is often undervalued in our indefinite short term world
+= difficulty of valuing private companies
+= when a founder "sells" clearly the buyer is overpaying since the seller doesn't have any more ideas to grow
+= when a founder rejects the offer, clearly the buyer did not pay enough
+= we have to find our way back to a definite future, and we need a cultural revolution
+= a startup is the largest endeavor over which you can have definite mastery
+= reject the tyranny of chance, you are not a lottery ticket
+
+
+
+# ch 7: follow the money
+
+= e.g. Pareto's principle, exponential growth, power law
+= in venture capital, investors try to profit from exponential growth in early-stage companies
+= a few companies attain exponentially greater value than all others
+= we don't live in a normal (gaussian) world, we live in a power law
+= "spray and pray" approach produces a battery of flops
+= blind diversification is bad, focus on a few rare stars that can become overwhelmingly valuable
+= scary but true: only invest in companies that have the potential to get as valuable as the entire fund
+= running a venture fund should not feel like buying lottery tickets
+= every single investment should be company that has good reason to have explosive growth
+= most investors fail to notice the power law because they are working on a large batch of would-be-failures at a point in time
+= VC's tend to spend more time on problematic companies that need help instead of the successful ones
+= remember that the top 12 companies in the world were all venture backed, have a market cap of $2 trillion (2012) and are worth more than all other tech companies combined
+= power law is important for all individuals - we are all "investors"
+= you cannot hedge your career by N different activities/jobs
+= schools dont teach in power law terms, all subjects get 45 mins
+= every student is expected to proceed at a similar pace, etc
+= its wrong to say "it doesn't matter what you do as long as you do it well"
+= instead, "choose something you are good at, but is also valuable in the future"
+= not everyone should start a company, most companies fail, so if you can join the right company, then
+= power law means that the differences between companies will dwarf the differences in roles inside companies
+= e.g. owing 0.01% of Google would be a better idea than owning 100% of your failed startup
+= if you start your own company, remember power law(s)
+= one market will probably be better than all the others
+= dont trust a world that doesn't understand power law to frame your decisions for you
+
+
+# ch 8: secrets
+
+= remember the question "what important truth do very few people agree with you on?"
+= if all "secrets" are known then there is no point
+= difference between "difficult" mysteries and "impossible" mysteries (e.g. string theory)
+= "what valuable company is no one building?" - every correct answer is a current secret
+= we have discovered the whole world, so we tend to believe less in secrets
+= one problem: we rely a lot on incrementalism in modern world
+= academics chase large number of trivial publications instead of new frontiers
+= another problem: risk aversion, no one wants to be both lonely and wrong
+= another problem: complacency, why try finding new frontiers when you can collect rent on the old?
+= another problem: if something was possible, somebody else would have done it already
+= one way to find secrets: look for hidden injustices
+= is it true there are no hidden injustices left?
+= e.g. Wiles proof of Fermat's last theorem
+= science, medicine, engineering, technology, cancer, dementia, metabolic decay
+= e.g. Uber, Lyft, Airbnb, Facebook
+= how to find secrets? secrets of nature, secrets of people
+= remember competition and capitalism are opposites of each other
+= what are people running companies not allowed to say?
+= are there fields that matter that haven't been standardized and institutionalized like physics?
+= e.g. nutrition
+= if you find a secret, do you tell anyone? or keep it to yourself?
+= unless it common wisdom, rarely a good idea to tell everything to anyone
+= just tell your own "company"
+= every great business is built around a secret that is hidden from the outside
+= the search space is not infinite, take the hidden paths
+
+
+# ch 9: foundations
+
+= bad decisions made early on are impossible to fix later
+= how well the founders know each other and how well they work together matter very much
+= founders should share a prehistory before starting a company together, otherwise its doomed
+= this is why founders and investors claims are formally defined
+= percentage ownership, who takes daily decisions, 
+= misalignment, e.g. CEO of a big company, should he try to get more shares or increase the value of a share?
+= smaller the board, easier for the directors to communicate
+= maybe 3 is ideal, not more than 5
+= a huge board just provides cover for whatever micro-dictator runs the org
+= maybe ok to hire lawyers and accountants that are "external"
+= otherwise everyone should be full time, invested in the company
+= consultants dont work, part times don't work, working remotely doesn't work
+= company does better the less it pays the CEO
+= giving equity to employees, should create commitment, not conflict
+= giving everyone equal equity is a bad idea
+= the "founding moment" is a period of time while the company is in creation mode
+= can be extended indefinitely
+
+
+
+# ch 10: mechanics of mafia
+
+= what is the point of building a company with people who don't want to spend time with each other after work?
+= recruiting is a core competency, should not be outsourced.
+= first 4 or 5 people join the company for equity, why should the 20th person join?
+= everyone makes tall claims, find specific answers for your company
+= there are lots of bad answers, most good people would make more money at Google
+= 2 kinds of compelling answers: about the mission, about the team
+= on the outside, they can be all different, on the inside theys should be the same kind of nerd
+= all the same kind of nerd, all equally obsessed
+= eliminate internal competition, everyone should do one thing, very well
+= cultures of total dedication, sometimes called "cults"
+= fanatically right about something that has been missed
+= doesn't have to make sense to conventional professionals, some people might call it "mafia"
+
+
+# ch 11: if you build it will they come?
+
+= customers won't come just because you build it, you have to make that happen, and its harder than it looks
+= U.S. ad industry is $150B and employs 600K people.
+= at $450B, sales industry is bigger, 3 million people work in sales
+= advertising doesn't make you buy right away, it creates a subtle impression that drives sales later
+= engineering is about deterministic systems, sales is about probabilistic systems
+= people overestimate the difficulty of science and engineering, and underestimate the difficulty of sales
+= sales grandmasters are difficult to catch, sales works best when hidden
+= almost everyone who has a "distribution" job (sales, marketing, advertising) have an unrelated job title
+= e.g. "account executives", "business development", "investment bankers"
+= superior sales and distribution can create a monopoly by itself, without any product differentiation
+= complex sales work well when you don't have salesmen at all, CEO should be directly responsible
+= businesses with complex sales succeed when you have 50-100% year-over-year growth for a decade
+= for smaller deals, establish a process where the sales team can automatically push the product to a large audience
+= there is a dead zone between "personal sales using salespeople" and "traditional advertising", at this range distribution is the hidden bottleneck
+= CLV: customer lifetime value, CAC: customer acquisition cost, CAC must be lower than CLV to be profitable
+= a product is viral if its core functionality encourages users to invite their friends
+= distribution is a power law, one of the segments will work much much better than others, dont waste time on the insignificant segments
+= poor sales rather than bad product is the most common cause of failure, just get one distribution channel to work really well
+= likewise for potential employees, need a viral distribution strategy, press can help attract investors and employees
+= nerds might wish that distribution could be ignored, this is not true
+= everyone is trying to sell something, employee, founder, investor
+= look around, if you don't see any salespeople, you ARE the sales person
+
+
+# ch 12: man and machine
+= both luddites and futurists think machines will replace humans
+= future belongs to entrepreneurs who seek to empower people rather than try to make them obsolete
+= people compete for jobs and resources, computers compete for neither
+= globalization means substitution (i.e. more competition)
+= technology is the one way for us to escape competition in a globalizing world
+= Paypal and Palantir both got lots of great results using a man+machine hybrid approach
+= <this chapter probably needs to be rewritten after gen ai>
+
+
+# ch 13: seeing green
+
+= why did clean tech fail? it got almost all the following questions wrong.
+= the questions:
+  == the engineering question: can you create breakthrough tech (10x) instead of incremental improvements?
+  == the timing question: is now the right time to start your particular business?
+  == the monopoly question: are you starting with a big share of a small market?
+  == the people question: do you have the right team?
+  == the distribution question: do you have a way to not just create but to deliver your product?
+  == the durability question: will your market position be defensible 10 and 20 years into the future?
+  == the secret question: have you identified a unique opportunity that others dont see?
+= myth of social entrepreneurship - if everyone thinks something is a good idea then things wont work out
+= the 1990's had one big idea "the internet is going to be big" and no other ideas
+= an entrepreneur can't benefit from macroscale insight unless his own plans begin at the micro scale
+= no sector will ever be so important that merely participating in it will be enough to build a great company
+= a valuable business must start by finding a niche and dominating a small market
+= finding small markets for energy solutions may be tricky - e.g. replace diesel as power source for a remote island
+= or maybe build modular reactors for quick deployment at military installations in hostile territories
+= paradoxically, the challenge for the enterpreneur who will create Energy 2.0 is to think small
+
+
+# ch 14: the founder's paradox
+
+= its both more powerful and more dangerous for a founder to be a distinctive individual instead of an interchangeable manager
+= people belong to a bell curve (normal distribution)
+= many founders have extreme traits, sometimes they show strong opposing traits at different points in time
+= maybe oscillate between sudden jerkiness and appealing charisma
+= maybe simultaneously an insider and an outsider
+= lots of examples of super-famous, crazy people, who "founded" a set of myths and then had sad deaths
+= too many popular musicians died at age 27
+= companies that create new tech often look more like feudal monarchies than mature modern organizations
+= dont overestimate your own power as an individual - founders job is to bring out the best of everyone at the company
+
+
+# conclusion: stagnation or singularity?
+= 4 choices
+  == recurrent collapse
+  == plateau
+  == extinction
+  == singularity
+= first two are unlikely, if third one happens then we wont be around to be sad about it
+= Ray Kurzweil thinks that AI driven singularity is coming
+= our task is to create the "singular" ways to go from zero to one
+= only by seeing our world anew, fresh and strange as the ancients who saw it first, can we both recreate it and preserve for the future
+
+################################################################################
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
