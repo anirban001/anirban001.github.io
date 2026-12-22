@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guess the Previous Number</title>
+<style>
+  :root {
+    color-scheme: light;
+    font-family: system-ui, -apple-system, sans-serif;
+    color: #243453;
+    background: #eaf4ff;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; min-height: 100dvh;
+    display: grid; place-items: center; padding: 20px;
+    background: radial-gradient(circle at 12% 12%, #d4e5ff 0, transparent 37%),
+                radial-gradient(circle at 92% 83%, #d8f4e9 0, transparent 34%), #eff6ff;
+  }
+  main {
+    width: min(100%, 580px); padding: clamp(22px, 5vw, 40px);
+    border-radius: 32px; background: white; text-align: center;
+    box-shadow: 0 12px 36px #314d7c20;
+  }
+  h1 { font-size: clamp(24px, 5vw, 32px); line-height: 1.2; margin: 0 0 22px; }
+  .stats { display: flex; gap: 12px; margin-bottom: 24px; }
+  .stat { flex: 1; border-radius: 16px; background: #eef3ff; padding: 12px 8px; }
+  .stat:nth-child(2) { background: #e7f8ef; }
+  .stat span { display: block; font-weight: 650; font-size: 14px; }
+  .stat strong { display: block; font-size: 29px; line-height: 1.2; }
+  .question {
+    background: #fff3d4; border: 2px solid #f5d887; border-radius: 24px;
+    padding: 18px 10px 20px; position: relative; overflow: hidden;
+  }
+  .question p { font-size: clamp(16px, 4vw, 20px); font-weight: 700; margin: 0; }
+  #number { font-size: clamp(84px, 23vw, 145px); line-height: 1.15; font-weight: 850; color: #263a65; }
+  .celebration {
+    position: absolute; inset: 0; z-index: 1; display: grid;
+    place-content: center; gap: 5px; text-align: center;
+    background: #d9f8e5; color: #116b50;
+  }
+  .celebration[hidden] { display: none; }
+  .celebration > .check {
+    display: grid; place-items: center; width: 66px; height: 66px;
+    border-radius: 50%; margin: 0 auto 3px;
+    background: #14805e; color: white; font-size: 44px; font-weight: 800;
+    animation: celebrate-pop 420ms cubic-bezier(.2,.8,.3,1.45) both;
+  }
+  .celebration strong { font-size: clamp(27px, 6vw, 40px); z-index: 1; }
+  .celebration .points { font-size: 22px; font-weight: 700; z-index: 1; }
+  .confetti { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+  .confetti i {
+    position: absolute; left: var(--x); top: 0;
+    width: 9px; height: 16px; border-radius: 3px;
+    background: var(--color); opacity: 0;
+    animation: celebrate-fall 1100ms var(--delay) ease-out both;
+  }
+  .stat.earned { animation: score-pop 500ms ease both; }
+  @keyframes celebrate-pop {
+    0% { transform: scale(.45); opacity: 0; }
+    100% { transform: scale(1); opacity: 1; }
+  }
+  @keyframes score-pop {
+    0%, 100% { transform: scale(1); }
+    45% { transform: scale(1.08); background: #daf7c8; }
+  }
+  @keyframes celebrate-fall {
+    0% { transform: translate(0,-18px) rotate(0); opacity: 1; }
+    70% { opacity: 1; }
+    100% { transform: translate(var(--drift),230px) rotate(var(--spin)); opacity: 0; }
+  }
+  .submit:disabled { cursor: default; background: #348a70; box-shadow: 0 4px 0 #286b58; }
+  input[readonly] { border-color: #72c7a2; background: #e9faf0; color: #116b50; }
+  @media (prefers-reduced-motion: reduce) {
+    .celebration > .check, .stat.earned { animation: none; }
+    .confetti { display: none; }
+  }
+  form { margin-top: 22px; }
+  label { display: block; font-weight: 700; margin-bottom: 8px; }
+  input {
+    width: 100%; border: 2px solid #c0cee2; border-radius: 16px;
+    padding: 10px; text-align: center; color: #243453; background: white;
+    font: inherit; font-size: 38px; line-height: 1.1; font-weight: 750;
+  }
+  input::placeholder { color: #9da9ba; }
+  button { font: inherit; cursor: pointer; }
+  .submit {
+    margin-top: 14px; width: 100%; border: 0; border-radius: 16px;
+    background: #126f5c; color: white; padding: 14px; font-size: 22px; font-weight: 750;
+    box-shadow: 0 4px 0 #095344;
+  }
+  .submit:hover { background: #0a604e; }
+  .submit:active { transform: translateY(2px); box-shadow: 0 2px 0 #095344; }
+  :focus-visible { outline: 3px solid #375dc6; outline-offset: 3px; }
+  #feedback {
+    min-height: 2.8em; display: grid; align-items: center; margin: 16px 0 4px;
+    font-size: 18px; font-weight: 700; color: #53677f;
+  }
+  #feedback[data-type="correct"] { color: #116b50; }
+  #feedback[data-type="retry"] { color: #80531c; }
+  .reset {
+    border: none; background: transparent; color: #546782;
+    font-size: 14px; font-weight: 650; text-decoration: underline; padding: 10px;
+  }
+  @media (max-width: 400px) {
+    body { padding: 12px; }
+    main { padding: 20px 16px; border-radius: 24px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Guess the Previous Number</h1>
+  <div class="stats" aria-label="Game statistics">
+    <div class="stat"><span>⭐ Score</span><strong id="score">0</strong></div>
+    <div class="stat"><span>🔥 Streak</span><strong id="streak">0</strong></div>
+  </div>
+  <section class="question" aria-label="Current question">
+    <p>What number comes before...?</p>
+    <div id="number" aria-live="polite" aria-atomic="true"></div>
+    <div id="celebration" class="celebration" hidden aria-hidden="true">
+      <div id="confetti" class="confetti"></div>
+      <div class="check">✓</div>
+      <strong>Correct!</strong>
+      <div class="points">+1 point ⭐</div>
+    </div>
+  </section>
+  <form id="game" novalidate autocomplete="off">
+    <label for="answer">Your answer</label>
+    <input id="answer" name="answer" type="text" inputmode="numeric" maxlength="3" placeholder="?" autocomplete="off" aria-describedby="feedback">
+    <button type="submit" id="check-answer" class="submit">Check answer</button>
+  </form>
+  <div id="feedback" role="status" aria-live="polite" aria-atomic="true">You've got this!</div>
+  <button type="button" id="reset" class="reset">Start over</button>
+</main>
+<script>
+  const numberEl = document.getElementById('number');
+  const answerEl = document.getElementById('answer');
+  const feedbackEl = document.getElementById('feedback');
+  const scoreEl = document.getElementById('score');
+  const streakEl = document.getElementById('streak');
+
+  const celebrationEl = document.getElementById('celebration');
+  const confettiEl = document.getElementById('confetti');
+  const checkButton = document.getElementById('check-answer');
+  const scoreCard = scoreEl.parentElement;
+
+  const cheers = ['Amazing job! ⭐', 'You did it! 🎉', 'Wonderful work! 🌟', 'Fantastic! Keep going!', 'Great thinking!'];
+  const encouragement = ['Good try! Give it another go.', 'Keep going! You can do it!', 'No worries. Try again!', 'Every try helps you learn!', 'Believe in yourself! Try again.'];
+  let currentNumber = 0;
+  let score = 0;
+  let streak = 0;
+  let celebrating = false;
+  let celebrationTimer = null;
+
+  function newQuestion() {
+    // A new integer between 1 and 100, without an immediate repeat.
+    let next;
+    do {
+      next = Math.floor(Math.random() * 100) + 1;
+    } while (next === currentNumber);
+    currentNumber = next;
+    numberEl.textContent = currentNumber;
+    answerEl.value = '';
+  }
+
+  function updateStats() {
+    scoreEl.textContent = score;
+    streakEl.textContent = streak;
+  }
+
+  function showFeedback(message, type) {
+    feedbackEl.textContent = message;
+    feedbackEl.dataset.type = type;
+  }
+
+  function chooseMessage(messages) {
+    const options = messages.filter(message => message !== feedbackEl.textContent);
+    return options[Math.floor(Math.random() * options.length)];
+  }
+
+  function stopCelebration() {
+    clearTimeout(celebrationTimer);
+    celebrationTimer = null;
+    celebrating = false;
+    celebrationEl.hidden = true;
+    confettiEl.replaceChildren();
+    scoreCard.classList.remove('earned');
+    answerEl.readOnly = false;
+    checkButton.disabled = false;
+    checkButton.textContent = 'Check answer';
+  }
+
+  function celebrateCorrectAnswer() {
+    celebrating = true;
+    answerEl.readOnly = true;
+    checkButton.disabled = true;
+    checkButton.textContent = 'Well done!';
+    celebrationEl.hidden = false;
+    scoreCard.classList.add('earned');
+    const colors = ['#ee647a', '#f5b82e', '#5b8def', '#31b98c', '#a779e7'];
+    for (let i = 0; i < 24; i++) {
+      const piece = document.createElement('i');
+      piece.style.setProperty('--x', (5 + (i * 37) % 91) + '%');
+      piece.style.setProperty('--color', colors[i % colors.length]);
+      piece.style.setProperty('--delay', (i % 6) * 70 + 'ms');
+      piece.style.setProperty('--drift', ((i % 2 ? 1 : -1) * (20 + i % 5 * 13)) + 'px');
+      piece.style.setProperty('--spin', (i % 2 ? 400 : -400) + 'deg');
+      confettiEl.appendChild(piece);
+    }
+    // Pause briefly so the child can enjoy the success before moving on.
+    celebrationTimer = setTimeout(() => {
+      stopCelebration();
+      newQuestion();
+      answerEl.focus();
+    }, 1600);
+  }
+
+  document.getElementById('game').addEventListener('submit', event => {
+    event.preventDefault();
+    if (celebrating) return;
+    const raw = answerEl.value.trim();
+    // An empty or malformed answer does not count as an attempt.
+    if (!/^\d+$/.test(raw)) {
+      showFeedback('Enter a number when you are ready.', 'neutral');
+      answerEl.focus();
+      return;
+    }
+    // The question can be 1, for which 0 is the correct answer.
+    if (Number(raw) === currentNumber - 1) {
+      score += 1;
+      streak += 1;
+      updateStats();
+      showFeedback(chooseMessage(cheers), 'correct');
+      celebrateCorrectAnswer();
+      return;
+    } else {
+      streak = 0;
+      updateStats();
+      showFeedback(chooseMessage(encouragement), 'retry');
+      // Keep the same question; do not reveal the answer or provide hints.
+      answerEl.value = '';
+    }
+    answerEl.focus();
+  });
+
+  document.getElementById('reset').addEventListener('click', () => {
+    stopCelebration();
+    score = 0;
+    streak = 0;
+    updateStats();
+    showFeedback("You've got this!", 'neutral');
+    newQuestion();
+    answerEl.focus();
+  });
+
+  newQuestion();
+</script>
+</body>
+</html>
